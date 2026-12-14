@@ -16,7 +16,7 @@ Copyright (c) <YEAR> <COPYRIGHT HOLDER>
 
 Permission is hereby granted, free of charge, to any individual or legal entity obtaining a copy of this software and associated documentation files (the "Software"), to use, copy, reproduce, modify, merge, publish, distribute (in source or binary form), sell, and sublicense copies of the Software and derivative works, for any purpose, including commercial and proprietary (closed-source) purposes, without any requirement to retain copyright notices, reproduce this license text, or state modifications.
 
-To the extent permitted by applicable law, the copyright holder waives or agrees not to assert moral rights to the extent necessary to exercise the rights granted under this License.
+To the greatest extent permitted by, but not in contravention of, applicable law, the copyright holder waives, or where waiver is not legally effective under applicable law, grants a limited, non-exclusive, royalty-free authorization to exercise and agrees not to assert, any moral rights (including rights of attribution and integrity) solely to the limited extent strictly necessary to enable You to exercise the rights granted under this Section 1 without attribution or notice requirements. Nothing in this License limits any non-waivable moral right that cannot lawfully be waived, authorized, or restricted under applicable law.
 
 @unnumberedsec 2. Non-Endorsement
 
