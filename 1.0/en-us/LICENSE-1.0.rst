@@ -2,7 +2,6 @@
 Progmasoft Public Simplified BSD-style Source License, Version 1.0 (PMP-SBsSL 1.0)
 ==================================================================================
 
-:Metadata: SPDX-License-Identifier: LicenseRef-PMP-SBsSL-1.0-only (or LicenseRef-PMP-SBsSL-1.0-or-later)
 :Metadata: Canonical URL: https://license.progmasoft.com/pmp-sbssl/1.0
 
 Copyright (c) <YEAR> <COPYRIGHT HOLDER>
