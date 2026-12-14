@@ -1,6 +1,6 @@
 # PMP-SBsSL — Progmasoft Public Simplified BSD-style Source License
 
-- **SPDX Identifier:** `LicenseRef-PMP-SBsSL-1.0-only`
+- **SPDX Identifiers:** `LicenseRef-PMP-SBsSL-1.0-only` / `LicenseRef-PMP-SBsSL-1.0-or-later`
 - **Current Version:** `1.0`
 - **Canonical Page:** https://license.progmasoft.com/pmp-sbssl/1.0
 - **Guide:** https://license.progmasoft.com/pmp-sbssl/1.0/guide

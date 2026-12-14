@@ -1,6 +1,6 @@
 # Progmasoft Public Simplified BSD-style Source License, Version 1.0 (PMP-SBsSL 1.0)
 
-- Identifiant SPDX : LicenseRef-PMP-SBsSL-1.0-only
+- Identifiant SPDX : LicenseRef-PMP-SBsSL-1.0-only (ou LicenseRef-PMP-SBsSL-1.0-or-later)
 - URL canonique : https://license.progmasoft.com/pmp-sbssl/1.0
 
 > AVERTISSEMENT : Ce texte est une traduction officielle en français (fr-FR) fournie à titre informatif uniquement. La version anglaise (en-US) est le seul texte canonique et juridiquement contraignant en cas de divergence.
@@ -23,7 +23,9 @@ DANS LA MESURE MAXIMALE AUTORISÉE PAR LA LOI APPLICABLE, LE LOGICIEL EST FOURNI
 
 DANS LA MESURE MAXIMALE AUTORISÉE PAR LA LOI APPLICABLE, EN AUCUN CAS LE TITULAIRE DES DROITS D'AUTEUR OU LES CONTRIBUTEURS NE POURRONT ÊTRE TENUS RESPONSABLES DE TOUT DOMMAGE DIRECT, INDIRECT, ACCESSOIRE, SPÉCIAL, EXEMPLAIRE OU CONSÉCUTIF (Y COMPRIS, SANS S'Y LIMITER, L'ACQUISITION DE BIENS OU SERVICES DE SUBSTITUTION, LA PERTE D'USAGE, DE DONNÉES OU DE BÉNÉFICES, OU L'INTERRUPTION D'ACTIVITÉ), QUELLE QU'EN SOIT LA CAUSE ET QUEL QUE SOIT LE FONDEMENT JURIDIQUE DE LA RESPONSABILITÉ, CONTRACTUELLE, SANS FAUTE OU DÉLICTUELLE (Y COMPRIS LA NÉGLIGENCE OU AUTRE), DÉCOULANT DE QUELQUE MANIÈRE QUE CE SOIT DE L'UTILISATION DE CE LOGICIEL, MÊME S'ILS ONT ÉTÉ AVISÉS DE LA POSSIBILITÉ D'UN TEL DOMMAGE.
 
-## 4. Divisibilité et langue canonique
+## 4. Versions ultérieures, divisibilité et langue canonique
+
+Si le titulaire des droits d'auteur place le Logiciel sous LicenseRef-PMP-SBsSL-1.0-or-later, Vous pouvez, à Votre choix, suivre les termes et conditions de la présente Version 1.0 ou de toute version ultérieure publiée par Progmasoft.
 
 Si une disposition quelconque de la présente Licence est jugée invalide ou inapplicable en vertu de la loi applicable, cette disposition sera limitée ou réformée dans la stricte mesure nécessaire pour la rendre applicable, et les autres dispositions resteront pleinement en vigueur.
 

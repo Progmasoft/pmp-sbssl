@@ -2,7 +2,7 @@
 Progmasoft Public Simplified BSD-style Source License, Version 1.0 (PMP-SBsSL 1.0)
 ==================================================================================
 
-:Metadata: SPDX-License-Identifier: LicenseRef-PMP-SBsSL-1.0-only
+:Metadata: SPDX-License-Identifier: LicenseRef-PMP-SBsSL-1.0-only (or LicenseRef-PMP-SBsSL-1.0-or-later)
 :Metadata: Canonical URL: https://license.progmasoft.com/pmp-sbssl/1.0
 
 Copyright (c) <YEAR> <COPYRIGHT HOLDER>
@@ -26,8 +26,10 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS 
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-4. Severability and Canonical Language
---------------------------------------
+4. Future Versions, Severability, and Canonical Language
+--------------------------------------------------------
+
+If the copyright holder designates the Software under LicenseRef-PMP-SBsSL-1.0-or-later, You may, at Your option, follow the terms and conditions either of this Version 1.0 or of any later version published by Progmasoft.
 
 If any provision of this License is held invalid or unenforceable under applicable law, that provision shall be limited or reformed to the minimum extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.
 
