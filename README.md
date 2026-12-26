@@ -19,6 +19,6 @@ Part of **PMP Licenses** (Progmasoft Public Licenses).
 | `en-US` (canonical) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://progmasoft.github.io/pmp-sbssl/` |
 | `fr-FR` (official translation) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://progmasoft.github.io/pmp-sbssl/fr-fr/` |
 
-Archived `1.0` files remain permanently available under `1.0/` and `https://storage.progmasoft.com/license/{en-us,fr-fr}/pmp-sbssl/1.0/`.
+Archived `1.0` files remain permanently available under `1.0/` and `https://progmasoft.github.io/pmp-sbssl/`.
 
 See [README.fr.md](README.fr.md) for the French overview.
